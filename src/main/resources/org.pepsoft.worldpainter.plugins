@@ -1,0 +1,7 @@
+{
+  "name": "Better Rivers Vanilla",
+  "version": "${project.version}",
+  "classes": [
+    "org.riverlayers.RiverLayersPlugin"
+  ]
+}
